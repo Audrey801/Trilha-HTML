@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Desafio HTML - Conhecendo as Tags</title>
+</head>
+
+<body id="topo">
+
+    <h1>HTML na Prática: Conhecendo as Principais Tags</h1>
+
+    <hr>
+
+    <h2>Índice</h2>
+
+    <ol>
+        <li><a href="#titulos">Tags de Títulos</a></li>
+        <li><a href="#paragrafo">Tag &lt;p&gt;</a></li>
+        <li><a href="#mark">Tag &lt;mark&gt;</a></li>
+        <li><a href="#small">Tag &lt;small&gt;</a></li>
+        <li><a href="#italico">Tag &lt;i&gt;</a></li>
+        <li><a href="#sublinhado">Tag &lt;u&gt;</a></li>
+        <li><a href="#strong">Tag &lt;strong&gt;</a></li>
+        <li><a href="#listas">Listas</a></li>
+        <li><a href="#links">Tag &lt;a&gt;</a></li>
+        <li><a href="#hr">Tag &lt;hr&gt;</a></li>
+        <li><a href="#subsup">Tags &lt;sub&gt; e &lt;sup&gt;</a></li>
+        <li><a href="#blockquote">Tag &lt;blockquote&gt;</a></li>
+        <li><a href="#font">Tag &lt;font&gt;</a></li>
+        <li><a href="#del">Tag &lt;del&gt;</a></li>
+        <li><a href="#abbr">Tag &lt;abbr&gt;</a></li>
+    </ol>
+
+    <hr>
+
+    <h2 id="titulos">1. Tags de Títulos (&lt;h1&gt; até &lt;h6&gt;)</h2>
+
+    <p>
+        As tags de título são utilizadas para organizar o conteúdo da página em níveis de importância.
+        O <strong>&lt;h1&gt;</strong> representa o título principal da página, enquanto
+        <strong>&lt;h2&gt;</strong> até <strong>&lt;h6&gt;</strong> representam subtítulos,
+        criando uma estrutura lógica que facilita a leitura dos usuários e dos mecanismos de busca.
+    </p>
+
+    <h1>Exemplo de H1</h1>
+    <h2>Exemplo de H2</h2>
+    <h3>Exemplo de H3</h3>
+    <h4>Exemplo de H4</h4>
+    <h5>Exemplo de H5</h5>
+    <h6>Exemplo de H6</h6>
+
+    <small><a href="#topo">Voltar ao índice</a></small>
+
+    <hr>
+
+    <h2 id="paragrafo">2. Tag &lt;p&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;p&gt;</strong> é utilizada para criar parágrafos.
+        Ela organiza blocos de texto, tornando a leitura mais agradável e estruturada.
+    </p>
+
+    <small><a href="#topo">Voltar ao índice</a></small>
+
+    <hr>
+
+    <h2 id="mark">3. Tag &lt;mark&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;mark&gt;</strong> serve para destacar partes importantes do texto,
+        como se fossem marcadas com um marca-texto.
+    </p>
+
+    <p>Exemplo: <mark>Este trecho está destacado.</mark></p>
+
+    <small><a href="#topo">Voltar ao índice</a></small>
+
+    <hr>
+
+    <h2 id="small">4. Tag &lt;small&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;small&gt;</strong> exibe um texto em tamanho reduzido,
+        sendo muito utilizada para observações, direitos autorais e notas de rodapé.
+    </p>
+
+    <small>Este é um exemplo utilizando a tag small.</small>
+
+    <hr>
+
+    <h2 id="italico">5. Tag &lt;i&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;i&gt;</strong> deixa o texto em itálico.
+        Geralmente é utilizada para palavras estrangeiras, nomes científicos ou expressões em destaque.
+    </p>
+
+    <p><i>Texto em itálico.</i></p>
+
+    <hr>
+
+    <h2 id="sublinhado">6. Tag &lt;u&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;u&gt;</strong> sublinha um texto.
+        Atualmente seu uso é mais restrito, pois normalmente a estilização é feita com CSS.
+    </p>
+
+    <p><u>Texto sublinhado.</u></p>
+
+    <hr>
+
+    <h2 id="strong">7. Tag &lt;strong&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;strong&gt;</strong> indica que um trecho possui grande importância.
+        Além de deixá-lo em negrito, ela adiciona significado semântico ao conteúdo.
+    </p>
+
+    <p><strong>Este texto possui maior importância.</strong></p>
+
+    <hr>
+
+    <h2 id="listas">8. Listas (&lt;ol&gt;, &lt;ul&gt; e &lt;li&gt;)</h2>
+
+    <p>
+        O HTML possui dois tipos principais de listas.
+        A tag <strong>&lt;ol&gt;</strong> cria listas ordenadas (numeradas),
+        enquanto a tag <strong>&lt;ul&gt;</strong> cria listas não ordenadas (com marcadores).
+        Os itens são definidos utilizando a tag <strong>&lt;li&gt;</strong>.
+    </p>
+
+    <h3>Lista Ordenada</h3>
+
+    <ol>
+        <li>Aprender HTML</li>
+        <li>Aprender CSS</li>
+        <li>Aprender JavaScript</li>
+    </ol>
+
+    <h3>Lista Não Ordenada</h3>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <hr>
+
+    <h2 id="links">9. Tag &lt;a&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;a&gt;</strong> cria hiperlinks que permitem navegar entre páginas
+        ou acessar sites externos.
+    </p>
+
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML" target="_blank">
+        Clique aqui para acessar a documentação HTML.
+    </a>
+
+    <hr>
+
+    <h2 id="hr">10. Tag &lt;hr&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;hr&gt;</strong> insere uma linha horizontal utilizada para separar
+        visualmente diferentes assuntos da página.
+    </p>
+
+    <hr>
+
+    <h2 id="subsup">11. Tags &lt;sub&gt; e &lt;sup&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;sub&gt;</strong> representa texto subscrito,
+        enquanto <strong>&lt;sup&gt;</strong> representa texto sobrescrito.
+    </p>
+
+    <p>H<sub>2</sub>O</p>
+
+    <p>5<sup>2</sup> = 25</p>
+
+    <hr>
+
+    <h2 id="blockquote">12. Tag &lt;blockquote&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;blockquote&gt;</strong> é utilizada para destacar uma citação longa
+        proveniente de outra fonte.
+    </p>
+
+    <blockquote>
+        "A melhor maneira de aprender programação é praticando todos os dias."
+    </blockquote>
+
+    <hr>
+
+    <h2 id="font">13. Tag &lt;font&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;font&gt;</strong> era utilizada para alterar tamanho, cor e fonte do texto.
+        Atualmente ela está obsoleta e foi substituída pelo CSS, mas ainda pode aparecer em sistemas antigos.
+    </p>
+
+    <font color="blue" size="5">
+        Exemplo utilizando a tag font.
+    </font>
+
+    <hr>
+
+    <h2 id="del">14. Tag &lt;del&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;del&gt;</strong> indica que um trecho foi removido ou deixou de ser válido.
+        O navegador normalmente exibe o texto riscado.
+    </p>
+
+    <p>Preço antigo: <del>R$ 199,90</del></p>
+
+    <hr>
+
+    <h2 id="abbr">15. Tag &lt;abbr&gt;</h2>
+
+    <p>
+        A tag <strong>&lt;abbr&gt;</strong> identifica abreviações ou siglas.
+        Ao passar o mouse sobre a sigla, o navegador exibe seu significado completo.
+    </p>
+
+    <p>
+        <abbr title="HyperText Markup Language">HTML</abbr> é a linguagem utilizada para estruturar páginas da Web.
+    </p>
+
+    <hr>
+
+    <h2>Conclusão</h2>
+
+    <p>
+        Neste desafio foram utilizadas as principais tags HTML ensinadas durante o curso.
+        Cada uma possui uma função específica para estruturar, organizar e dar significado
+        ao conteúdo de uma página, formando a base do desenvolvimento web.
+    </p>
+
+	<p>
+    Saiba mais sobre as tags de títulos:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/Heading_Elements" target="_blank">
+        Documentação da MDN
+    </a>
+</p>
+
+	<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/p" target="_blank">
+        Tag &lt;p&gt;
+    </a>
+</p>
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/mark" target="_blank">
+        Tag &lt;mark&gt;
+    </a>
+</p>
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/small" target="_blank">
+        Tag &lt;small&gt;
+    </a>
+</p>
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/i" target="_blank">
+        Tag &lt;i&gt;
+    </a>
+</p>
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/u" target="_blank">
+        Tag &lt;u&gt;
+    </a>
+</p>
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/strong" target="_blank">
+        Tag &lt;strong&gt;
+    </a>
+</p>
+
+<p>
+    Saiba mais sobre listas HTML:
+</p>
+
+<ul>
+    <li>
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/ol" target="_blank">
+            Tag &lt;ol&gt;
+        </a>
+    </li>
+
+    <li>
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/ul" target="_blank">
+            Tag &lt;ul&gt;
+        </a>
+    </li>
+
+    <li>
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/li" target="_blank">
+            Tag &lt;li&gt;
+        </a>
+    </li>
+</ul>
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/a" target="_blank">
+        Tag &lt;a&gt;
+    </a>
+</p>
+
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/hr" target="_blank">
+        Tag &lt;hr&gt;
+    </a>
+</p>
+
+<p>
+    Saiba mais:
+</p>
+
+<ul>
+    <li>
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/sub" target="_blank">
+            Tag &lt;sub&gt;
+        </a>
+    </li>
+
+    <li>
+        <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/sup" target="_blank">
+            Tag &lt;sup&gt;
+        </a>
+    </li>
+</ul>
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/blockquote" target="_blank">
+        Tag &lt;blockquote&gt;
+    </a>
+</p>
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/font" target="_blank">
+        Tag &lt;font&gt; (obsoleta)
+    </a>
+</p>
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/del" target="_blank">
+        Tag &lt;del&gt;
+    </a>
+</p>
+
+<p>
+    Saiba mais:
+    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Element/abbr" target="_blank">
+        Tag &lt;abbr&gt;
+    </a>
+</p>
+
+
+
+</body>
+
+… ou criar um novo repositório na linha de comando
+echo "# Trilha-HTML" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Audrey801/Trilha-HTML.git
+git push -u origin main
+
+… ou enviar um repositório existente pela linha de comando
+git remote add origin https://github.com/Audrey801/Trilha-HTML.git
+git branch -M main
+git push -u origin main
+
+</html>
+```
